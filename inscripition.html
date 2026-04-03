@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="styles1.css" />
+    <script src="controles.js"></script>
+  </head>
+  <body>
+    <form onsubmit="return verif()" >
+      <fieldset>
+        <legend>VOTRE PROFILE</legend>
+
+      <fieldset>
+        <label for=""> vous etes : </label>
+        <input type="radio" id="mr" name="r1" /><label for="">Mr</label>
+        <input type="radio"  id="md" name="r1" /><label for="">madame</label> <br />
+        <label for="">CIN:</label>
+        <input type="text" placeholder="votre cin" id="cin" />         
+         <label for="">  edite le :</label> <input type="text" placeholder="jj/mm/aaaa" id="dt"> <br>
+        <label for="">Nom et prenom:</label>
+        <input type="text" placeholder="votre prenom et nom" id="nom" /><br />
+        <label for="">Avez vous des attentes ?</label> <input type="radio" id="p"  name="r2">Oui<input type="radio" name="r2" id="k">Non <br>
+        <textarea name="" id="" cols="30" rows="10"></textarea>
+        <label for="">lesquelles?</label> <br>
+        <label for="">il vous reste :</label> <input type="text" placeholder="500"> caractéres <br>
+        <input type="checkbox" id="accepte"> <label for="">j'accepte les termes et conditions génerales</label> <br>
+      <hr>
+      <button value="submit" id="btn1" >s'inscrire</button>
+      <button value="reset" id="btn1" >annuler</button>
+      
+    </fieldset>
+    </form>
+  </body>
+</html>

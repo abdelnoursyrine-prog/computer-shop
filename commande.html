@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='styles1.css'>
+    <script src='controles.js'></script>
+</head>
+<body>
+    <h2 id="cm" >COMMANDE</h2>
+
+<form id="form">
+
+  <div class="container">
+
+    <div class="product">
+      <img src="files/acer.png" alt="Acer Laptop">
+      <h3>Acer</h3>
+      <p>▼ Fiche technique</p>
+      <p class="price">Prix: 1850dt</p>
+      <p class="specs">Acer 15-Dw4004nk i5 12e Gén NVIDIA GeForce 512Go SSD</p>
+      <input type="text" id="inputAcer" placeholder="Entrez Quantité">
+    </div>
+
+    <div class="product">
+      <img src="files/hp.png" alt="HP Laptop">
+      <h3>HP</h3>
+      <p>▼ Fiche technique</p>
+      <p class="price">Prix: 1700dt</p>
+      <p class="specs">PC Portable HP 15-fc0019nk AMD RYZEN 3 16Go 512Go SSD</p>
+      <input type="text" id="inputHp" placeholder="Entrez Quantité">
+    </div>
+
+  </div>
+
+  <button id="btn"  type="button" onclick="facture()">Commander</button>
+
+</form>
+<h2>VOTRE FACTURE:</h2>
+<table border="1" id="facture" >
+<tr>
+<th>Ordinateur</th>
+<th>Prix Unitaire</th>
+<th>Quantité</th>
+<th>Prix Total</th>
+</tr>
+<tr>
+<td>Acer</td>
+<td>1850 DT</td>
+<td id="qteAcer" ></td>
+<td id="totalAcer" ></td>
+</tr>
+
+<tr>
+<td>HP</td>
+<td>1700 DT</td>
+<td id="qteHp" ></td>
+<td id="totalHp" ></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Total</strong></td>
+<td id="totalQuantite"></td>
+<td><strong id="totalPrix"></strong></td>
+</tr>
+</table>
+<p class="thanks">Merci pour votre confiance...</p>
+
+
+<div id="resultat"></div>
+
+</body>
+</html>
